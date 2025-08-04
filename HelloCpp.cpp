@@ -8,3 +8,7 @@ class HelloCpp
       cout<<"Hello World"<<endl;
    }
 };
+int main()
+{
+  cout<<"Hello salma"<<endl;
+}
