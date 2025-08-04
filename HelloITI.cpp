@@ -7,4 +7,8 @@ class HelloITI
    {
       cout<<"Hello ITI" <<endl;
    }
+   void print3()
+   {
+      cout<<"Hello GIT" <<endl;
+   }
 };

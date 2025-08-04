@@ -1,6 +1,6 @@
 #include <iostream>
 using namespace std;
-class HelloWorld
+class HelloCpp
 {
  public:
    void print()
